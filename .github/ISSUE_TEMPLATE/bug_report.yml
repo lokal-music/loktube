@@ -1,0 +1,59 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in LokTube
+title: "[BUG] "
+type: Bug
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Steps to reproduce the behavior.
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: A clear and concise description of what you expected to happen.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: LokTube Version & Package Type
+      placeholder: "e.g. v2.2.4 (NSIS / DMG / AppImage / DEB / Flatpak)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Logs / Screenshots / Additional context
+      description: Paste any relevant console/terminal errors, attach screenshots, or add extra context here.
+    validations:
+      required: false
